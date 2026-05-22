@@ -1,1 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>용유중 진학센터</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;800&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#0b1d3a;
+  --navy-mid:#163260;
+  --gold:#c9a84c;
+  --gold-lt:#e8c97a;
+  --cream:#f7f3eb;
+  --white:#fff;
+  --txt:#1a1a2e;
+  --muted:#7a8499;
+  --border:rgba(201,168,76,.2);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Noto Sans KR',sans-serif;
+  background:var(--cream);
+  max-width:430px;
+  margin:0 auto;
+  min-height:100vh;
+  color:var(--txt);
+}
+
+.site-header{
+  padding:30px 20px 10px;
+}
+
+.badge{
+  display:inline-block;
+  background:var(--navy);
+  color:var(--gold);
+  font-size:10px;
+  padding:6px 12px;
+  border-radius:20px;
+  font-weight:700;
+}
+
+.title{
+  margin-top:12px;
+  font-size:30px;
+  color:var(--navy);
+  font-family:'Noto Serif KR',serif;
+  font-weight:700;
+}
+
+.title em{
+  color:var(--gold);
+  font-style:normal;
+}
+
+.subtitle{
+  margin-top:6px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.page{
+  display:none;
+</html>
